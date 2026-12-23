@@ -27,3 +27,9 @@ A from-scratch SolidWorks rebuild of [Microduck](https://github.com/pollen-robot
 ## Credits
 
 Original robot design by [Pollen Robotics](https://github.com/pollen-robotics).
+
+## License
+
+These models are recreated from scratch in SolidWorks, using Pollen Robotics' published Microduck meshes as a measuring reference. The original meshes are not included here.
+
+To respect the license of the original design, the CAD in this repo is shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): credit the source, non-commercial use only, and share changes under the same license.
